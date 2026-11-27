@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+outputs/
+checkpoints/
+data/
+datasets/
+*.pth
+*.pt
+*.joblib
+*.csv
+.venv311/
